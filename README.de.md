@@ -33,6 +33,8 @@ Mit Regeln (RegEx auf Fenstertitel und/oder Prozessname) können Fenster auch be
 - **Umschalttaste beim Minimieren gedrückt halten**, damit ein Fenster dieses eine Mal in der Taskleiste bleibt
 - **Beim Beenden** von Trayme werden alle versteckten Fenster wiederhergestellt
 - Ein zweiter Start von `Trayme.exe` öffnet die Einstellungen der laufenden Instanz
+- **Trayme-Symbol ausblenden** in den Einstellungen, wenn es nicht im Infobereich stehen soll; Trayme arbeitet weiter, und ein erneuter Start von `Trayme.exe` öffnet die Einstellungen, in denen sich das Symbol wieder einblenden lässt
+- **Beenden** in den Einstellungen (mit Rückfrage) beendet Trayme auch bei ausgeblendetem Symbol
 - **Info** (im Menü oder über den ⓘ-Button unten links in den Einstellungen) zeigt Version, Entwickler, den GitHub-Link und Programm-Updates
 
 ## Regeln

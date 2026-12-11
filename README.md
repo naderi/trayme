@@ -33,6 +33,8 @@ With rules (regex on the window title and/or the process name), windows can also
 - **Hold Shift while minimizing** to keep a window on the taskbar just this once
 - **Exiting** Trayme restores all hidden windows
 - Starting `Trayme.exe` a second time opens the settings of the running instance
+- **Hide the Trayme icon** in the settings if you do not want it in the tray; Trayme keeps working, and starting `Trayme.exe` again opens the settings, where the icon can be shown again
+- **Quit** in the settings (with a confirmation) exits Trayme even when its icon is hidden
 - **About** (in the menu, or the ⓘ button at the bottom left of the settings) shows the version, the developer, the GitHub link and program updates
 
 ## Rules
